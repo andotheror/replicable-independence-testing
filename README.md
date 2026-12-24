@@ -1,0 +1,9 @@
+# From High Confidence to Replicability: Sharp Rates for Independence Testing
+
+We determine the sample complexity of testing independence when two runs on fresh data must agree under shared randomness. A product experiment on pairs of rows gives the lower bound. We also relate high-confidence testing to replicability and give efficient tests for independence, closeness and uniformity.
+
+[Read the paper](main.pdf) · [Abstract](https://andotheror.github.io/p/from-high-confidence-to-replicability-sharp-rates-for-independence-testing.html)
+
+Topics: replicability, independence testing, discrete distributions.
+
+AI assisted with developing mathematical results, proofs, and manuscript preparation.
