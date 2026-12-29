@@ -8,4 +8,4 @@ For two variables with N ≥ M values, total variation separation ε and disagre
 
 Keywords: replicability, replicable algorithms, independence testing, distribution testing, sample complexity, minimax lower bounds, high-confidence testing, oracle complexity
 
-The [first release](main_old_2026-12-23.pdf) of December 23, 2026 remains available ([DOI](https://doi.org/10.5281/zenodo.25686943)).
+The [first release](main_old_20261223.pdf) of December 23, 2026 remains available ([DOI](https://doi.org/10.5281/zenodo.25622425)).
